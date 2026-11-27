@@ -2,8 +2,6 @@
 
 C programlama dili ile geliştirilmiş, konsol tabanlı **Panel De Pon** bulmaca oyunu.
 
-> Yıldız Teknik Üniversitesi — Bilgisayar Mühendisliği Bölümü, *Bilgisayar Bilimlerine Giriş* dönem projesi olarak geliştirilmiştir.
-
 ## Proje Hakkında
 
 Oyun, kullanıcı tarafından belirlenen `N x M` boyutlarındaki (en fazla `20 x 20`) bir matris üzerinde oynanır. Tahtada beş farklı blok sembolü (`*`, `/`, `+`, `%`, `O`) ve boş hücreleri temsil eden `.` karakteri bulunur. Amaç, blokları yatayda yer değiştirerek yatay veya dikeyde en az **3 adet aynı sembolü** bir araya getirmek, patlatmak ve blokların en üst satıra taşmasını engellemektir.
