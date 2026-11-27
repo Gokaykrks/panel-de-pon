@@ -4,11 +4,6 @@ C programlama dili ile geliştirilmiş, konsol tabanlı **Panel De Pon** bulmaca
 
 > Yıldız Teknik Üniversitesi — Bilgisayar Mühendisliği Bölümü, *Bilgisayar Bilimlerine Giriş* dönem projesi olarak geliştirilmiştir.
 
-## Demo Videosu
-
-Oyunun çalışır halini YouTube üzerinden izleyebilirsiniz:  
-https://youtu.be/cKtCrFQGkxk
-
 ## Proje Hakkında
 
 Oyun, kullanıcı tarafından belirlenen `N x M` boyutlarındaki (en fazla `20 x 20`) bir matris üzerinde oynanır. Tahtada beş farklı blok sembolü (`*`, `/`, `+`, `%`, `O`) ve boş hücreleri temsil eden `.` karakteri bulunur. Amaç, blokları yatayda yer değiştirerek yatay veya dikeyde en az **3 adet aynı sembolü** bir araya getirmek, patlatmak ve blokların en üst satıra taşmasını engellemektir.
@@ -23,6 +18,12 @@ Oyun, kullanıcı tarafından belirlenen `N x M` boyutlarındaki (en fazla `20 x
 - **Eşleşme & Patlatma:** Seçilen grubun sol-üst koordinatından itibaren yatay ve dikey ardışık aynı semboller sayılır; en az 3 eşleşme varsa daha uzun olan doğrultudaki bloklar patlatılır.
 - **Yer Çekimi Simülasyonu:** Patlatma sonrası oluşan boşluklar, her sütun alttan yukarı taranarak üstteki blokların aşağı düşürülmesiyle doldurulur.
 - **Taşma Kontrolü & İstatistikler:** Her tur sonunda en üst satır (`0. indeks`) kontrol edilir; bu satıra herhangi bir blok ulaşırsa `GAME OVER` ile oyun sonlanır. Her hamlede toplam yer değiştirme ve toplam patlatılan blok sayısı ekranda gösterilir.
+
+## Oyun İçi Görüntüler
+
+| Yer Değiştirme & Yeni Satır | Patlatma & Yer Çekimi | Oyun Sonu (Game Over) |
+| :---: | :---: | :---: |
+| <img src="screenshots/swap-and-new-row.png" alt="Yer Değiştirme ve Yeni Satır" width="260" /> | <img src="screenshots/match-and-gravity.png" alt="Patlatma ve Yer Çekimi" width="260" /> | <img src="screenshots/game-over.png" alt="Game Over" width="260" /> |
 
 ## Kurulum ve Çalıştırma
 
@@ -51,30 +52,17 @@ gcc panel-de-pon.c -o panel-de-pon.exe
    - `2` → **Patlatma:** En az 3 aynı sembolden oluşan yatay veya dikey grubun en sol-üst hücresinin koordinatını (`x3 y3`) girin.
    - `0` → **Çıkış:** Oyunu sonlandırın.
 
-### Örnek Konsol Çıktısı
-
-```text
-.....
-.....
-.....
-+O%/.
-/++O.
-/%/O.
-++O+%
-/++/%
-
-* Toplam Yer Degistirme: 1 *
-* Toplam Patlatilan Eleman: 3 *
------------------------
-```
-
 ## Proje Yapısı
 
 ```text
 panel-de-pon/
-├── panel-de-pon.c   # Ana kaynak kod (oyun döngüsü, patlatma ve yer çekimi mantığı)
-├── .gitignore       # Derleme çıktıları ve yerel dosyalar için ignore kuralları
-└── README.md        # Proje dokümantasyonu
+├── panel-de-pon.c                  # Ana kaynak kod (oyun döngüsü, patlatma ve yer çekimi mantığı)
+├── screenshots/
+│   ├── swap-and-new-row.png        # Yer değiştirme ve yeni satır ekleme görüntüsü
+│   ├── match-and-gravity.png       # Patlatma ve yer çekimi görüntüsü
+│   └── game-over.png               # Taşma ve oyun sonu görüntüsü
+├── .gitignore                      # Derleme çıktıları ve yerel dosyalar için ignore kuralları
+└── README.md                       # Proje dokümantasyonu
 ```
 
 ## Kullanılan Teknolojiler
